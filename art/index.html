@@ -22,16 +22,25 @@
     </head>
   <body>	  
 	<header>
-	<iframe class="iframeheader" src="../header.html" style="border:none;">
-	</iframe>
+		<div class="header">
+			<div class="typewriter">
+				<p id="HeaderText"></p>
+			</div>
+			<div class="subheader flexcontainer">
+				<p>junebugJamboree.neocities.org</p>
+				<div class="headerlinks">
+					<p><a href="/">home</a> <b>|</b> <a href="/about">about</a> <b>|</b> <a href="/blog">blog</a> <b>|</b> <a href="/art">art</a> <b>|</b> <a href="/thing">fifth thing</a></p>
+				</div>
+			</div>
+		</div>
 	</header>
 	<main>
 	
 		<div class="gallery-image-container">
 			<p id="imagecontent" class="center"></p>
 		</div>
-		<div class="textbox">
-		<h2 id="imagetitle" class="header-text" style="font-size:24px;"></h2>
+		<div class="textbox topright bottomleft">
+		<h2 id="imagetitle" class="header-text topright" style="font-size:24px;"></h2>
 			<i><p id="imagedate"></p></i>
 			<h3>Description:</h3>
 			<p id="imagedescription"></p>
@@ -41,9 +50,8 @@
 		</div>
 	
 	</main>
+  <script type="text/javascript" src="/js/artList.js" ></script>
+  <script type="text/javascript" src="/js/artGallery.js" ></script>
+  <script type="text/javascript" src="/js/randomHeader.js" ></script>
   </body>
-  <script type="text/javascript" src="../js/artList.js" ></script>
-  <script type="text/javascript" src="../js/artGallery.js" ></script>
-
- 
 </html>

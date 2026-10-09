@@ -81,22 +81,6 @@ var pageList = [
 		`,
 		"theme":"city",
 	},
-		{
-		"pgNum": "3", 
-		"imgUrl": "https://file.garden/Y5hdfT_qkQx7G08g/Tracheotomy/Tests/Shirt/ShirtTest.png",
-		"date":new Date("2023-06-08T02:08:50Z"),
-		"additionalHtml":`
-			<div style="border: 1px dotted white; position:absolute; top:232px; left:61px; width:90px; height:94px; z-index:8;"></div>
-			<div style="border: 1px dotted white; position:absolute; top:232px; left:61px; width:90px; height:94px; z-index:8;"></div>
-			<div style="border: 1px dotted white; position:absolute; top:232px; left:61px; width:90px; height:94px; z-index:8;"></div>
-			<div style="border: 1px dotted white; position:absolute; top:232px; left:61px; width:90px; height:94px; z-index:8;"></div>
-"
-			<img class="pageimage" src="https://file.garden/Y5hdfT_qkQx7G08g/Tracheotomy/Tests/Shirt/Shirt-Icons.png" style="position:absolute; top:210px; left:60px;">
-			<img class="pageimage" src="https://file.garden/Y5hdfT_qkQx7G08g/Tracheotomy/Tests/Shirt/April-Record.png" style="position:absolute; top:181px; left:434px;">
-		`,
-		"theme":"",
-		"backgroundMusic":"file:///D:/Music/The%20Genesis%20Project/Youtube%20Rip/%EF%BC%9F%EF%BC%9F%EF%BC%9F%20-%20Menuing.mp3",
-	},
 ]
 
 //Some pages need dedicated functions because i'm a madwoman, so i'll toss them here because for some reason embedding <script> tags just doesn't wanna work

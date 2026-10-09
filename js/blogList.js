@@ -19,4 +19,9 @@ var blogList = [
 		"url": "/blog/posts/2025-01-03-maids.html",
 		"date": new Date("2025-01-03T05:51:00Z")
 	},
+	{
+		"title": "Whoops. Kept ya waitin', huh?",
+		"url": "/blog/posts/2026-09-04-whoops.html",
+		"date": new Date("2026-09-04T19:30:00Z")
+	},
 ]

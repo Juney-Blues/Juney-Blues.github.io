@@ -48,7 +48,7 @@ const getUrlComic = () => {
 var currentComic = parseInt(getUrlComic());
 
 //all this code was by flare for tracheotomy, i have repurposed it because i am lazy! ty flare <3
-//i did fuck around with some things though. so if anything looks stupid that's why ^_^;
+//i did fuck around with some things though. so if anything looks extremely stupid that's why ^_^;
 const loadPage = async () => {
 	const pageIndex = parseInt(getUrlPage())
 	

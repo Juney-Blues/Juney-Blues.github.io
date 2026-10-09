@@ -1,21 +1,26 @@
 :root {
-	--main-bg-color:           #007880;
-	--main-accent-color:       #134955;
-	--page-container-bg-color: #B8B8B8;
+	--text-color:                 #ffffff;
+	--link-color:                 #ffffff;
+	--main-bg-color:              #007880;
+	--main-accent-color:          #134955;
+	--textbox-gradient-top:       #000000;
+	--background-gradient-top:    #0c1125;
+	--background-gradient-bottom: #000b;
+	--blog-background:            #000000;
 }
 
 body {
   background-color:      black;
-  color:                 white;
-  font-family:           Courier;
-  background-image:      linear-gradient(#0c1125, #000b);
+  color:                 var(--text-color, #ffffff);
+  font-family:           Courier New;
+  background-image:      linear-gradient(var(--background-gradient-top, #0C1125), var(--background-gradient-bottom, #000b));
   background-repeat:     repeat;
   background-attachment: fixed;
 }
 
 main{
   margin-top:   200px;
-  max-width:    80%;
+  max-width:    70%;
   display:      block;
   margin-left:  auto;
   margin-right: auto;
@@ -68,53 +73,83 @@ main{
   }
   
 .subheader {
-  position: fixed;
-  width: 100%;
-  height:100%;
-  padding: 2px;
-  left:0;
-  text-align: left;
+  padding: 2px 8px;
   background-color: var(--main-accent-color, #134955);
   color: white;
   }
   
  @media only screen and (max-width: 750px) {
+	 main {
+	   max-width: 90%;
+	 }
 	.subheader h2 {
-		display: none;
+	   display: none;
 	}
 }
-  
+
 .headerlinks {
-  position: fixed;
-  width: 100%;
-  text-align: right;
-  padding-right: 4px;
-  color: white;
-  font-size: 16px;
-  box-sizing: border-box;
-  padding-right: 16px;
 }
 
 .textbox {
+  background-attachment: fixed,scroll;
   background-color: var(--main-bg-color, #007880);
-  color: white;
+  background-image: linear-gradient(var(--background-gradient-top, #000), var(--main-accent-color, #134955));
+  color: var(--text-color, #ffffff);
   border-style: solid;
-  border-width: 2px;
+  border-width: 1px;
   border-color: var(--main-accent-color, #134955);
   padding: 8px;
-  background-image: linear-gradient(#000,#000000cd),url('./images/textbox-pattern.png');
-  background-attachment: fixed,scroll;
+  margin-bottom: 10px;
+}
+
+.topright {
+  border-top-right-radius: 32px;
+}
+
+.bottomleft {
+  border-bottom-left-radius: 32px;
+}
+
+.flexcontainer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.flexcontainer .textbox{
+  flex: 1;
+}
+.flexcontainer .blog{
+  align-self: flex-start;
+  flex: 4;
+}
+
+.wideflex {
+  display: flex;
+  flex-direction: column;
+  /*width: 70%;*/
+  flex: 2;
+}
+
+.thinflex {
+  display: flex;
+  flex-direction: column;
+  /*width: 30%;*/
+  flex: 1;
 }
 
 .blog {
-  background-image: linear-gradient(#000,#000000cd);
-  width: 77%;
-  float: left;
+  background-image: none;
+  background-color: black;
+  /*width: 77%;*/
+  /*float: left;*/
 }
 
 .blog-archive {
-  width: 18%;
-  float: right;
+  /*width: 18%;*/
+  /*float: right;*/
+  align-self: flex-start;
 }
 #blog-archive-list {
   list-style: "-";
@@ -132,13 +167,15 @@ main{
 }
 
 .blog-preview {
-  width: 70%;
-  float: left;
+  /* max-width: 70%; */
+  color: white;
+  background-image: none;
+  background-color: black;
 }
 
 .art-preview {
-  width: 25%;
-  float: right;
+  /* max-width: 25%; */
+  /* float: right; */
 }
 .art-preview img{
   border-color: var(--main-bg-color, #007880);
@@ -150,7 +187,6 @@ main{
 .art-preview img:hover { 
    transform: scale(1.1); 
 }
-
 
 .marqueebox {
   position: relative;
@@ -282,6 +318,8 @@ details {
 
 h1{
     font-size: 30px;
+	min-height:30px;
+	padding: 0px 8px;
 }
 
 h2{
@@ -328,4 +366,40 @@ iframe{
   display: block;
   outline: none;
 }
+/********/
+/*themes*/
+/********/
 
+/*cream*/
+.cream {
+  --main-bg-color:           #007880;
+  --main-accent-color:       #134955;
+  --page-container-bg-color: #B8B8B8;
+}
+
+/*cat with a jetpack*/
+/**************************************************************/
+.cat {
+  background-image: url("/images/cat/bkSea.png");
+}
+
+.cat .header-text {
+  background-image: url("/images/cat/greenchecker.png");	
+}
+
+.cat .textbox {
+  background-attachment: scroll;
+  background-image: url("/images/cat/bgchecker.png");
+  border-image: url("/images/cat/greenborder3.png") 12 repeat;
+  border-image-width: 12px;
+  border-width: 6px;
+}
+
+.cat .topright {
+  border-radius: 0;
+}
+
+.cat .bottomleft {
+  border-radius: 0;
+}
+/**************************************************************/

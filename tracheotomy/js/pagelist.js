@@ -689,7 +689,7 @@ var pageList = [
 		`,
 	},
 	
-	{
+	/*{
 		"pgNum": "51", 
 		"imgUrl": "",
 		"date":new Date("2023-12-12T16:00:50Z"),
@@ -697,7 +697,7 @@ var pageList = [
 		"additionalHtml":`
 			<iframe id="embedded-anim" frameborder="0" src="http://localhost:8060/tmp_js_export.html" allowfullscreen="" width="1040" height="780"></iframe>
 		`,
-	},
+	},*/
 	
 ]
 
@@ -762,5 +762,6 @@ const chapterList = [
 		"title1": "TRACHEOTOMY.1",
 		"title2": "Watch As I Perform My Own Tracheotomy (working title)",
 		"firstPage": 1,
-	}
+	},
+
 ]

@@ -30,24 +30,18 @@ let loadFlag = () => {
 //stolen code from Rarebit lmao
 let currentPage = Number(findGetParameter("pg"));
 
-
 nextPage = currentPage + 1;
 prevPage = currentPage - 1;
-
-/*
-why did i write this in such a stupid way the first time lmao, just call the gotopage 
-
 //draw page image and additional html
 document.getElementById("pagecontent").innerHTML = `<img class="pageimage" src="${pageList[currentPage].imgUrl}" /> ${pageList[currentPage].additionalHtml ? pageList[currentPage].additionalHtml : ""}`;
 
 
 setPageLinks(currentPage);
-
+document.querySelector(".nextpage").addEventListener("click", goToPage)
+document.querySelector(".prevpage").addEventListener("click", goToPage)
 
 document.documentElement.className = pageList[currentPage].theme
 loadFlag();
-
-*/
 function findGetParameter(parameterName) { //function used to write a parameter to append to the url, to give each comic page its own unique url
     let result = null,
     tmp = []; 
@@ -58,7 +52,6 @@ function findGetParameter(parameterName) { //function used to write a parameter 
     }
     return result;
 }
-
 
 //code suggestion by Saphire Lattice @magenta-luna on cohost
 
@@ -115,8 +108,6 @@ let activeMusic = backgroundMusic1;
 
 let fadeTime = 1;
 let fadeInVolume = 1;
-
-
 //set music and ambience
 function setPageSound(){
     //keep ambience and music looping between pages without getting interrupted
@@ -178,13 +169,17 @@ function preloadSound(url){
 	aud.src = url;
 }
 
-/////////////////////////////////////////////////////////////////////////////////////
-function goToPage(linkedPage) {
+function goToPage(event) {
+  event.preventDefault()
+  history.pushState(null, '', this.href); 
+
+  let linkedPage = parseInt(this.href.split("=")[1])
+  currentPage = linkedPage
 
   // Set new links for page arrows
   setPageLinks(linkedPage)
   //clear image
- // document.querySelector("#pagecontent img").src = ""
+  document.querySelector("#pagecontent img").src = ""
   // Set new image
   document.getElementById("pagecontent").innerHTML = `<img class="pageimage" src="${pageList[linkedPage].imgUrl}" /> ${pageList[linkedPage].additionalHtml ? pageList[linkedPage].additionalHtml : ""}`;
   //get new theme
@@ -202,16 +197,7 @@ function goToPage(linkedPage) {
   }
   //set music and ambience
   setPageSound();
-}
-//////////////////////////////////////////////////////////////////////////////////////
-
-function pageButton(event) {
-  event.preventDefault()
-  history.pushState(null, '', this.href); 
-
-  let linkedPage = parseInt(this.href.split("=")[1])
-  currentPage = linkedPage
-  goToPage(linkedPage);
+  
 }
 /*
 function displayBranch(choiceID,branchID) {
@@ -333,7 +319,3 @@ function writeCharacter(num) {
 }
 
 
-//load all the shit
-goToPage(currentPage);
-document.querySelector(".nextpage").addEventListener("click", pageButton)
-document.querySelector(".prevpage").addEventListener("click", pageButton)

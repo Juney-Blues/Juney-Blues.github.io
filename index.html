@@ -10,7 +10,7 @@
          This makes it easier to make new pages for your site. -->
     <link href="style.css" rel="stylesheet" type="text/css" media="all">
     
-    		<meta property="og:site_name" content="junebugjamboree.neocities.org">
+    	<meta property="og:site_name" content="junebugjamboree.neocities.org">
         <meta property="og:title" content="Junebug Jamboree!!!!"/>
         <meta name="theme-color" content="#007880">
         <meta property="og:description" content="June's silly site, has a comic! you should read it!"/>
@@ -25,8 +25,17 @@
   <body>	  
 
 <header>
-<iframe class="iframeheader" src="header.html" style="border:none;">
-</iframe>
+	<div class="header">
+		<div class="typewriter">
+			<p id="HeaderText"></p>
+		</div>
+		<div class="subheader flexcontainer">
+			<p>junebugJamboree.neocities.org</p>
+			<div class="headerlinks">
+				<p><a href="/">home</a> <b>|</b> <a href="/about">about</a> <b>|</b> <a href="/blog">blog</a> <b>|</b> <a href="/art">art</a> <b>|</b> <a href="/thing">fifth thing</a></p>
+			</div>
+		</div>
+  </div>
 </header>
 
 <main>
@@ -49,30 +58,41 @@
 	</div>
   </div>
   
-  <div class="textbox">
-    <p class="header-text" id="comicTitle"></p3>
+  <div class="textbox topright" style="min-height:12em">
+    <p class="header-text topright" id="comicTitle"></p3>
 	<p id="comicDescription"></p>
-    
-  </div>
-
-  <br>
-  
-  <div class="blog-preview textbox">
-    <p class="header-text">BLOG!</p>
-	<p id="blogPreview"></p>
   </div>
   
-  <div class="art-preview textbox">	
-	<p class="header-text">LATEST ART!</p>
-	<a href="./art/"><p id="artPreviewImage"></p></a>
-	<p id="artPreviewTitle"</p>
-  </div>
+  <div class="flexcontainer">
+	<div class="wideflex">
+		<div class="textbox">
+			<p class="header-text">MISCELLANEA!</p>
+			<p><a href= "/knuckles/?c=0&pg=1">Knuckles and Friends Go To Hell!</a> - A sprite comic I made as a joke because I was bored.</p>
+			<p><a href="https://www.tumblr.com/juney-blues/tagged/motivation%20quest">Motivation Quest!</a> - An MS Paint Fan Adventure about trying to find the motivation.<br>(i'll mirror this on MSPFA when i'm feeling less lazy. or you could do it. lol)</p>
+			<p><a href="/cat/">Cat with a Jetpack!</a> - An unfinished Cave Story mod.</p>
+		</div>
   
+		<div class="textbox blog-preview bottomleft">
+			<p class="header-text">BLOG!</p>
+			<p id="blogPreview"></p>
+		</div>
+	</div>
+	
+	<div class="thinflex">
+	    <div class="art-preview textbox">	
+			<p class="header-text">LATEST ART!</p>
+			<a href="./art/"><p id="artPreviewImage"></p></a>
+			<p id="artPreviewTitle"</p>
+		</div>
+	</div>
+	
+  </div>
 </main>
 <script type="text/javascript" src="tracheotomy/js/pagelist.js" ></script>
 <script type="text/javascript" src="js/comicTab.js" ></script>
 <script type="text/javascript" src="js/artList.js" ></script>
 <script type="text/javascript" src="js/blogList.js" ></script>
 <script type="text/javascript" src="js/updateMainPage.js" ></script>
+<script type="text/javascript" src="js/randomHeader.js" ></script>
 </body>
 </html>
