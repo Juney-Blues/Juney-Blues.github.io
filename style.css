@@ -13,6 +13,7 @@ body {
   background-color:      black;
   color:                 var(--text-color, #ffffff);
   font-family:           Courier New;
+  font-size:             17px;
   background-image:      linear-gradient(var(--background-gradient-top, #0C1125), var(--background-gradient-bottom, #000b));
   background-repeat:     repeat;
   background-attachment: fixed;
@@ -144,6 +145,7 @@ main{
   background-color: black;
   /*width: 77%;*/
   /*float: left;*/
+  font-family: Arial, Sans-Serif;
 }
 
 .blog-archive {
@@ -171,6 +173,7 @@ main{
   color: white;
   background-image: none;
   background-color: black;
+  font-family: Arial, Sans-Serif;
 }
 
 .art-preview {

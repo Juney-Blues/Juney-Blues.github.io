@@ -43,7 +43,21 @@ const randomText = [
 		"<h1>I went to the Crab Nicholson Extreme Sleepover!</h1>",
 		"<h1>Watch FLCL!</h1>",
 		"<h1>Read FLCL!</h1>",
-		"<p>An ASCII man sits inside an ASCII house. Is the house made of man? Or is he made of house?</p>"
+		"<p>An ASCII man sits inside an ASCII house. Is the house made of man? Or is he made of house?</p>",
+        "<h1>Too complex for 1:1 simulation!</h1>",
+        "<h1>How cute could the future be, if you're not in it?!</h1>",
+        "<h1>I'm gonna say a bad word, just watch me!</h1>",
+        "<h1>Blame it on the misfortune of me never betraying anyone in my entire life, EVER.</h1>",
+        "<h1>Sit down and sing a song about gold!</h1>",
+        "<h1>YOU SEE DEAD ELDROND. HE LOOKS VERY ELEGANT AND WISE.</h1>",
+        "<h1>Not suitable for those 18 or over or under or anyone at all really!</h1>",
+        "<h1>Batteries not included!</h1>",
+        "<h1>Uranium not included!</h1>",
+        "<h1>Warning! Contents may appear exactly as falsely advertised!</h1>",
+        "<h1>Silly!</h1>",
+        "<h1>Not sponsored by Foobie Bletch!</h1>",
+        "<h1>Not sponsored by Velox Neb!</h1>",
+        "<h1>Vs lbh pna ernq guvf, lbh'er tnl!</h1>"
 	];
       
 var i = Math.floor(randomText.length*Math.random())

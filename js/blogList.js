@@ -24,4 +24,9 @@ var blogList = [
 		"url": "/blog/posts/2026-09-04-whoops.html",
 		"date": new Date("2026-09-04T19:30:00Z")
 	},
+	{
+	"title": "Tumblr Deleted!",
+	"url": "/blog/posts/2026-12-29-delorted.html",
+	"date": new Date("2026-12-29T23:30:00Z")
+	},
 ]
