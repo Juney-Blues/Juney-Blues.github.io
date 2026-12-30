@@ -2,7 +2,7 @@ body {
   
   background-color: #212121;
   color: white;
-  font-family: Courier;
+  font-family: Courier New;
   background-attachment: fixed;
   margin: 0;
   image-rendering: pixelated;
@@ -125,7 +125,7 @@ li {
   margin: 0;
   padding: 0;
   font-size: 1.2em;
-  font-family: courier;
+  font-family: Courier New;
   background-color: var(--page-container-bg-color, #B8B8B8);
 }
 
@@ -221,7 +221,7 @@ ul {
 }
 
 .dissonancebutton{
-	font-family: Courier;
+	font-family: Courier New;
 	text-align: Center;
 }
 /*username colors*/
