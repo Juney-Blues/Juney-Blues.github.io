@@ -1,3 +1,4 @@
+//this was originally written by flare. juney gummed it up and made it all overcomplicated. eugh.
 // Usernames
 const knownUsers = {
 	yellow: {
@@ -9,7 +10,7 @@ const knownUsers = {
 		username: "SpringInsect113"
 	},
 	none: {
-		color: "#007880",
+		color: "#000000",
 		username: ""
 	},
 }
@@ -35,7 +36,6 @@ const getUrlPage = () => {
 
 const loadPage = async () => {
 	const pageIndex = parseInt(getUrlPage())
-	//console.log(pageIndex)
 	const page = comicObject.pages[pageIndex]
 	const comicLength = comicObject.pages.length
 	//get current chapter
@@ -55,9 +55,6 @@ const loadPage = async () => {
 		document.getElementById("pageContent").append(img)
 	}
 
-	// Set Theme
-	document.body.className = page.theme ?? ""
-	
 	// Set Header Title
 	if (chapter.defaultheader != null){
 		document.getElementById("pageTitle").innerHTML = chapter.defaultheader;
@@ -84,13 +81,41 @@ const loadPage = async () => {
 		document.getElementById("preloadPrev").src = comicObject.linkPrefix + comicObject.pages[pageIndex - 1].img
 	}
 
-	// Load additional credits
+
+	//functions we can just pass the page along to
+	setTheme(page);
+
+	loadCredits(page);
+
+	getKeyNav(page);
+
+	//from audio.js
+	generate_audio(page);
+
+	// Scroll to top
+	window.scrollTo(0, 0);
+}
+
+// Set Theme
+const setTheme = (page) => {
+	if (themeOverride == ""){
+		document.body.className = page.theme ?? "";
+	}
+	else {
+		document.body.className = themeOverride;
+	}
+}
+// Load additional credits
+const loadCredits = (page) => {
 	if (page.credit != null) {
 		document.getElementById("pageCredits").innerHTML = page.credit
 	} else {
 		document.getElementById("pageCredits").innerHTML = ""
 	}
-	// Get whether key navigation is allowed
+}
+
+// Get whether key navigation is allowed
+const getKeyNav = (page) => {
 	if (page.keynav == false) {
 		isKeyNavAllowed = false;
 	}
@@ -101,12 +126,6 @@ const loadPage = async () => {
 	if(page.nonlooping == true) {
 		restartGif();
 	}
-	
-	// Scroll to top
-	window.scrollTo(0, 0);
-
-	//load audio
-	generate_audio(page);
 }
 
 // Init custom page events

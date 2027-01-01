@@ -2,3 +2,5 @@
 - page 34 (add open dissonance log button) ☑ (janky but it works)
 - figure out godot embeds
 - redo credits page ☑
+- theme overrides for accessibility reasons (dark mode)
+    - unlockable themes? having more stupid bullshit to click around pages for could be fun
