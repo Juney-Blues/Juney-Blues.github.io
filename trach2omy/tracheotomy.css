@@ -250,7 +250,9 @@ ul {
   border-radius: 12px;
 }
 /*===================================================*/
-
+.fasttransition {
+    --themeTransition: background-color 0.5s 0s;
+}
 
 /* LOGS */
 

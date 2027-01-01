@@ -4,13 +4,16 @@
 themeOverride = "";
 themeList = [];
 
+const unlockTheme = (theme) => {
+    themeList.push(theme);
+}
 
 const changeTheme = (theme) => {
     themeOverride = theme;
+    applyTheme();
 }
 
-
-const unlockTheme = (theme) => {
-
+const applyTheme = () => {
+    document.body.className = themeOverride;
 }
 
