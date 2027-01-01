@@ -375,9 +375,14 @@ iframe{
 
 /*cream*/
 .cream {
-  --main-bg-color:           #007880;
-  --main-accent-color:       #134955;
-  --page-container-bg-color: #B8B8B8;
+  --text-color:                 #ffffff;
+  --link-color:                 #ffffff;
+  --main-bg-color:              #007880;
+  --main-accent-color:          #134955;
+  --textbox-gradient-top:       #000000;
+  --background-gradient-top:    #0c1125;
+  --background-gradient-bottom: #000b;
+  --blog-background:            #000000;
 }
 
 /*cat with a jetpack*/

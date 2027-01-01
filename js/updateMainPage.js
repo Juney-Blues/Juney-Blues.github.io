@@ -3,7 +3,7 @@ let currentBlog = blogList.length - 1
 
 //update art preview
 document.getElementById("artPreviewTitle").innerHTML = `<i>${artList[currentArt].title}</i>`;
-document.getElementById("artPreviewImage").innerHTML = `<img class="art-gallery-image image-fit" src="${artList[currentArt].imgUrl}"/>`;
+document.getElementById("artPreviewImage").innerHTML = `<img class="image-fit" src="${artList[currentArt].imgUrl}"/>`;
 
 //update blog preview
   async function loadBlogPreview() {
