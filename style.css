@@ -1,9 +1,10 @@
 :root {
 	--text-color:                 #ffffff;
+    --header-text-color:          #ffffff;
 	--link-color:                 #ffffff;
 	--main-bg-color:              #007880;
 	--main-accent-color:          #134955;
-	--textbox-gradient-top:       #000000;
+	--textbox-gradient-top:       #0c1125;
 	--background-gradient-top:    #0c1125;
 	--background-gradient-bottom: #000b;
 	--blog-background:            #000000;
@@ -70,7 +71,7 @@ main{
   padding: 0px;
   text-align: left;
   background-color:  var(--main-bg-color, #007880);
-  color: white;
+  color: var(--header-text-color, white);
   }
   
 .subheader {
@@ -94,7 +95,7 @@ main{
 .textbox {
   background-attachment: fixed,scroll;
   background-color: var(--main-bg-color, #007880);
-  background-image: linear-gradient(var(--background-gradient-top, #000), var(--main-accent-color, #134955));
+  background-image: linear-gradient(var(--textbox-gradient-top, #0c1125), var(--main-accent-color, #134955));
   color: var(--text-color, #ffffff);
   border-style: solid;
   border-width: 1px;
@@ -166,6 +167,7 @@ main{
   margin-left:		 -8px;
   margin-right: 	 -8px;
   padding: 			 10px;
+  color:             var(--header-text-color, #fff);
 }
 
 .blog-preview {
@@ -376,6 +378,7 @@ iframe{
 /*cream*/
 .cream {
   --text-color:                 #ffffff;
+  --header-text-color:          #ffffff;
   --link-color:                 #ffffff;
   --main-bg-color:              #007880;
   --main-accent-color:          #134955;
@@ -384,7 +387,20 @@ iframe{
   --background-gradient-bottom: #000b;
   --blog-background:            #000000;
 }
-
+/******/
+/*tracheotomy*/
+.tracheotomy {
+  --text-color: black;
+  --header-text-color: #ffffff;
+  --link-color: #0047c2;
+  --main-bg-color: #212121;
+  --main-accent-color: #B8B8B8;
+  --textbox-gradient-top: #B8B8B8;
+  --background-gradient-top: #8c8c8c;
+  --background-gradient-bottom: #8c8c8c;
+  --blog-background: #000000;
+}
+/************/
 /*cat with a jetpack*/
 /**************************************************************/
 .cat {
