@@ -57,7 +57,14 @@ const randomText = [
         "<h1>Silly!</h1>",
         "<h1>Not sponsored by Foobie Bletch!</h1>",
         "<h1>Not sponsored by Velox Neb!</h1>",
-        "<h1>Vs lbh pna ernq guvf, lbh'er tnl!</h1>"
+        "<h1>Vs lbh pna ernq guvf, lbh'er tnl!</h1>",
+        "<h1>This is not a what! Don't call it a what!</h1>",
+        "<h1>The medium is the message!</h1>",
+        "<h1>Read Understanding Comics!</h1>",
+        "<h1>Litagano Motscoud!</h1>",
+        "<h1>I kinda like it.</h1>",
+        "<h1>Um... Can't I have both?</h1>",
+        "<h1>Watch Furuhata Ninzaburo!</h1>"
 	];
       
 var i = Math.floor(randomText.length*Math.random())
