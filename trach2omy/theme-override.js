@@ -19,7 +19,7 @@ const applyTheme = () => {
     document.body.className = themeOverride;
 }
 
-if(sessionStorage.getItem("tracheotomyThemeOverride") != (null || "")){
+if(sessionStorage.getItem("tracheotomyThemeOverride")){
     themeOverride = sessionStorage.getItem("tracheotomyThemeOverride");
     applyTheme();
 }
